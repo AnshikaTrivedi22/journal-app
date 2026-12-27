@@ -1,0 +1,19 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://anshikatrivedi737646_db_user:Trivedi123@cluster0.xvisdcn.mongodb.net/
+      database: journaldb
+      auto-index-creation: true
+
+
+server:
+  port: 8081
+  error:
+    include-message: always
+    include-binding-errors: always
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.web: DEBUG
+
